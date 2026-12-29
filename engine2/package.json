@@ -1,0 +1,18 @@
+{
+  "name": "tourist-place-search-and-ranking-engine2",
+  "version": "1.0.0",
+  "description": "Engine 2 logic, ranking heap, and MySQL-backed API for the Theme 2 Tourist Place Search and Ranking System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test_engine2.js && node test_ranking_v2.js",
+    "eval": "node eval.js",
+    "check": "node --check server.js && node --check engine2_core.js && node --check backend_db_connection.js && node --check admin_security.js && node --check eval.js && node --check test_ranking_v2.js"
+  },
+  "author": "Vivek B M (USN: 01FE24BCA266)",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.15.3"
+  }
+}
